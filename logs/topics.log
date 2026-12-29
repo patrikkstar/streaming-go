@@ -1,0 +1,4 @@
+Topic: answers	TopicId: JUeIf6IYTyyDEoIEQqhW6w	PartitionCount: 1	ReplicationFactor: 1	Configs: message.timestamp.type=LogAppendTime
+	Topic: answers	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+Topic: vacancies	TopicId: kwzQVGFZQ0GfGYfsNenavg	PartitionCount: 1	ReplicationFactor: 1	Configs: message.timestamp.type=LogAppendTime
+	Topic: vacancies	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 

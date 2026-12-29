@@ -1,0 +1,4 @@
+Silver 2546 ['name', 'role', 'area', 'published', 'skills', 'amount', 'currency', 'gross', 'net']
+Bronze ['source', 'vacancy_id', 'status', 'snapshot_date', 'published_at', 'area', 'employer_id', 'employer_inn', 'employer_ogrn', 'employer_name', 'name', 'role', 'sphere', 'salary_from', 'salary_to', 'currency', 'gross', 'experience', 'schedule', 'employment', 'key_skills', 'description', 'url']
+hw.silver_stream 2546
+Selected 150 107118795 107051439

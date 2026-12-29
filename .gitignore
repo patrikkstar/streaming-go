@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+batch.json
+*.sqlite*
+
+.idea/
+*.zip
+.env
+
+report.md
+*.pdf
+*.tex

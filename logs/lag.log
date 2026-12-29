@@ -1,0 +1,39 @@
+1798581096.408712 active 
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+go-decision     vacancies       0          14              150             136             rdkafka-ded3c974-a68e-44b1-8f75-915f0bc95055 /172.30.0.1     rdkafka
+1798581119.3832097 active 
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+go-decision     vacancies       0          29              150             121             rdkafka-ded3c974-a68e-44b1-8f75-915f0bc95055 /172.30.0.1     rdkafka
+1798581142.5592527 active 
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+go-decision     vacancies       0          44              150             106             rdkafka-ded3c974-a68e-44b1-8f75-915f0bc95055 /172.30.0.1     rdkafka
+1798581164.5836236 active 
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+go-decision     vacancies       0          59              150             91              rdkafka-ded3c974-a68e-44b1-8f75-915f0bc95055 /172.30.0.1     rdkafka
+1798581186.5313702 active 
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+go-decision     vacancies       0          74              150             76              rdkafka-ded3c974-a68e-44b1-8f75-915f0bc95055 /172.30.0.1     rdkafka
+1798581188.6998308 stop 
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+go-decision     vacancies       0          75              150             75              rdkafka-ded3c974-a68e-44b1-8f75-915f0bc95055 /172.30.0.1     rdkafka
+1798581305.4366436 paused 
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+go-decision     vacancies       0          75              150             75              -               -               -
+1798581327.6205683 active 
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+go-decision     vacancies       0          88              150             62              rdkafka-27cdbbbf-5306-4256-8182-7148c72ebfd2 /172.30.0.1     rdkafka
+1798581349.9794583 active 
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+go-decision     vacancies       0          104             150             46              rdkafka-27cdbbbf-5306-4256-8182-7148c72ebfd2 /172.30.0.1     rdkafka
+1798581372.2100208 active 
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+go-decision     vacancies       0          118             150             32              rdkafka-27cdbbbf-5306-4256-8182-7148c72ebfd2 /172.30.0.1     rdkafka
+1798581394.4150755 active 
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+go-decision     vacancies       0          133             150             17              rdkafka-27cdbbbf-5306-4256-8182-7148c72ebfd2 /172.30.0.1     rdkafka
+1798581416.668139 active 
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+go-decision     vacancies       0          148             150             2               rdkafka-27cdbbbf-5306-4256-8182-7148c72ebfd2 /172.30.0.1     rdkafka
+1798581420.822893 finish 
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+go-decision     vacancies       0          150             150             0               rdkafka-27cdbbbf-5306-4256-8182-7148c72ebfd2 /172.30.0.1     rdkafka
